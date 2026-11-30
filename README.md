@@ -103,4 +103,6 @@ The suite uses a small, hand-built price series where you can work out the corre
 * Round trips are tracked per ticker, and partial sells collapse into a single round-trip
 * Tests use zero transaction costs from the broker.
 
+## License
+This project is licensed under the [MIT LICENSE](LICENSE)
 
